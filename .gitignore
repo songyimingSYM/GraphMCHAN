@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Experiment outputs
+final_multi_channel_results_*.csv
+GraphMCHAN_LD_curve_*.npz
+
+# Environments and editor files
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
